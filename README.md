@@ -181,40 +181,6 @@ CPI-Inflation-Prediction/
 └── README.md
 ```
 
-## 🚀 How to Run the Project
-
-1. Clone the repository:
-
-```bash
-[git clone https://github.com/aryas410/CPI-Inflation-Prediction.git]
-```
-
-2. Navigate to the project directory:
-
-```bash
-cd CPI-Inflation-Prediction
-```
-
-3. Install the required libraries:
-
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn scipy jupyter
-```
-
-4. Start Jupyter Notebook:
-
-```bash
-jupyter notebook
-```
-
-5. Open `CPI_LR.ipynb` and execute the notebook cells.
-
-**Note:** Update the dataset path in the notebook to match your local project directory. For example:
-
-```python
-df = pd.read_csv("inflation_cpi(1).csv")
-```
-
 ## 📌 Conclusion
 
 This project demonstrates how data analysis and regression techniques can be used to study consumer price movements and predict CPI index values.
