@@ -1,4 +1,4 @@
-# 🇮🇳 Indian Consumer Price Index (CPI) Analysis and Prediction
+# Indian Consumer Price Index (CPI) Analysis and Prediction
 
 ## 📌 Project Overview
 
@@ -186,7 +186,7 @@ CPI-Inflation-Prediction/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/CPI-Inflation-Prediction.git
+[git clone https://github.com/aryas410/CPI-Inflation-Prediction.git]
 ```
 
 2. Navigate to the project directory:
@@ -228,9 +228,6 @@ It also highlights the importance of time-based validation and comparing model p
 ## 👩‍💻 Author
 
 **Arya Ganesh Sawant**
-
-BSc Information Technology | Data Science & Analytics
-
 **Project:** Indian Consumer Price Index (CPI) Analysis and Prediction
 
 ---
